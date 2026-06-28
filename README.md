@@ -199,9 +199,4 @@ http://localhost:8080
 * Team Fit Recommendations
 * Multi-Candidate Comparison
 
-
-* Portfolio: https://soubhagya-portfolio-olive.vercel.app
-
----
-
 ⭐ If you found this project useful, consider giving it a star.
